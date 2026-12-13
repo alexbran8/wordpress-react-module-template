@@ -1,5 +1,7 @@
 # Repository agent guidance
 
+See `PERMISSIONS.md` for the repository's allowed, approval-required, and prohibited agent actions.
+
 ## Scope and permissions
 
 - Work only inside this repository unless the user explicitly authorizes another location.
